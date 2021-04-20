@@ -1,1 +1,1 @@
-https://www.npmjs.com/package/react-giphy-searchbox
+https://www.npmjs.com/package/react-giphy-searchbox - React Giphy Searchbox
