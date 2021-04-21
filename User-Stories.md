@@ -92,7 +92,7 @@ As a logged in user on any page I can click on a cog in the top navbar to view m
 ## Creating a new server/channel
 As a logged in user I want to be able to create a new server
 - When create the server I want to be able to create channels and invite other users
-  - Once the other users message I want to be able to rely to their messages
+    - Once the other users message I want to be able to rely to their messages
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -100,7 +100,7 @@ As a logged in user I want to be able to create a new server
 ## Delete Server/Channel
 As a logged in user, I want to be able to delete a server as well as delete my channels
 - When I am on one of my servers I want to be able to delete any channel that is not in use
-  - I would also like to delete the entire server if it is not in use
+    - I would also like to delete the entire server if it is not in use
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -112,10 +112,10 @@ As a logged in user I want to search for any user and any server
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## Privet message
-As a logged in user I want to be able to privet message any user
+## Private message
+As a logged in user I want to be able to private message any user
 - When on a specific server channel I want to be able to click on a user and be redirected to a direct message chat
- - There i would like the ability to message the user one on one
+   - There i would like the ability to message the user one on one
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
