@@ -119,5 +119,3 @@ As a logged in user I want to be able to private message any user
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-SOURCE: [Link to Original Google Doc](https://docs.google.com/document/d/1aGezAf41XAja0KncIjgmovlwGJVVvzAGDgG9oZ3xNoU/edit#)
