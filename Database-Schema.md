@@ -1,1 +1,1 @@
-https://drawsql.app/appacademy-6/diagrams/echo
+![Database Schema](https://drawsql.app/appacademy-6/diagrams/echo)
