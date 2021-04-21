@@ -1,0 +1,1 @@
+https://drawsql.app/appacademy-6/diagrams/echo
