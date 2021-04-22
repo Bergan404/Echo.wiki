@@ -1,4 +1,4 @@
-## Routes
+## Frontend Routes
 - `/home` -> homepage
 - `/login` -> login page
 - `/signup` -> signup page
