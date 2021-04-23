@@ -1,2 +1,4 @@
 - https://www.npmjs.com/package/react-giphy-searchbox - React Giphy Searchbox
 - https://echo-cord.herokuapp.com/ - Site Link
+- https://stackoverflow.com/questions/58420012/foreign-keys-relationship-between-models-in-sqlalchemy-flask - relationships
+- https://stackoverflow.com/questions/24933784/one-to-one-relationship-in-flask - relationships(one to one)
